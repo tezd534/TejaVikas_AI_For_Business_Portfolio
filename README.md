@@ -1,29 +1,48 @@
-Applied AI Solutions for Business and Technology<br>
-Teja Vikas Donepudi<br>
-Reflection section<br>
-What you learned across all modules
-These projects showed me that machine learning is a full process, not just fitting a model. I started by understanding the problem and exploring the data, then cleaned and prepared it, built models, evaluated them, and interpreted the results. The biggest lesson was that data quality and preparation often matter as much as the choice of algorithm. I also learned that a high score on one metric doesn't guarantee a useful model, so results have to be judged against the goal of the problem.
+# Applied AI Solutions for Business and Technology
 
-Skills you developed:
-Data preprocessing: handling missing values, duplicates and outliers, encoding categorical variables, and scaling features
-Exploratory analysis and visualization: using charts to find patterns and relationships and to explain findings clearly
-Model building: training and comparing models such as [linear regression, decision trees, random forest, k-means]
-Model tuning and evaluation: using train/test splits, cross-validation, hyperparameter tuning, and metrics such as [accuracy, F1 score, RMSE]
-Tools: working with [Python, pandas, scikit-learn, Matplotlib]
+**Author:** Teja Vikas Donepudi
 
-How these projects prepare you for real-world ML tasks:
-Real data is rarely clean, and these projects gave me practice turning raw data into something usable. I learned to compare approaches, troubleshoot errors, check for overfitting, and justify my decisions. I also improved at explaining technical results in plain language, which matters when the audience makes decisions but doesn't build models. I still want to grow in [model deployment, larger datasets, deep learning].
+## Contents
 
-AI Statement:
-I used generative AI (Gemini by Google) as a support tool for these projects, mainly to [explain concepts, debug code, suggest approaches, improve wording] and to help draft my reflection. I reviewed and tested the suggestions before using them, and revised them to fit my data and goals. The final decisions, interpretation of results, and submitted work are my responsibility. This experience showed me that AI can speed up learning, but its output needs to be checked.
+- [Projects](#projects)
+- [Reflection](#reflection)
+- [AI Statement](#ai-statement)
 
-Projects completed in this course:<br>
-Project 1 Chapter 1: Machine Learning Review<br>
-Project 2 Chapter 3: Classification<br>
-Project 3 Chapter 5: Support Vector Machines<br>
-Project 4 Chapter 6: Decision Trees<br>
-Project 5 Chapter 8: Dimensionality Reduction<br>
-Project 6 Chapter 10: Artificial Neural Networks<br>
-Project 7 Chapter 16: Natural Language Processing<br>
-Link to the Project Notebooks:<br> 
-[Link to Project on Google](https://drive.google.com/drive/folders/1jmTH8np5-QPeg2W52Mhbjq9sing8ryMM?usp=sharing)
+## Projects
+
+| Project | Chapter | Topic |
+|:-------:|:-------:|-------|
+| 1 | 1 | Machine Learning Review |
+| 2 | 3 | Classification |
+| 3 | 5 | Support Vector Machines |
+| 4 | 6 | Decision Trees |
+| 5 | 8 | Dimensionality Reduction |
+| 6 | 10 | Artificial Neural Networks |
+| 7 | 16 | Natural Language Processing |
+
+**Project notebooks:** [View on Google Drive](https://drive.google.com/drive/folders/1jmTH8np5-QPeg2W52Mhbjq9sing8ryMM?usp=sharing)
+
+## Reflection
+
+### What I Learned Across All Modules
+
+These projects showed me that machine learning is a complete process, not just fitting a model. It involves understanding the problem, exploring and preparing the data, building models, evaluating them, and interpreting the results.
+
+The modules progressed from machine learning fundamentals to classification, support vector machines, and decision trees, then to dimensionality reduction, neural networks, and natural language processing. The biggest lesson was that data quality and preparation often matter as much as the choice of algorithm. I also learned that a high score on one metric does not guarantee a useful model, so results must be judged against the goal of the problem.
+
+### Skills I Developed
+
+- **Data preprocessing:** cleaning data, scaling features, and preparing text for modeling
+- **Exploratory analysis and visualization:** using charts to find patterns and explain findings clearly
+- **Model building:** working with classifiers, support vector machines, decision trees, and neural networks
+- **Dimensionality reduction:** simplifying high-dimensional data while retaining important information
+- **Model tuning and evaluation:** using data splits, cross-validation, hyperparameter tuning, and metrics such as accuracy, precision, recall, and F1 score
+- **Tools:** Python, pandas, scikit-learn, Matplotlib, and TensorFlow/Keras
+
+### Preparation for Real-World ML Tasks
+
+Real-world data is rarely clean, and these projects gave me practice turning raw data into something usable. I learned to compare approaches, troubleshoot errors, check for overfitting, and justify my decisions. I also improved at explaining technical results in plain language, which matters when decision makers are not model builders. Going forward, I want to build my experience in model deployment, larger datasets, and deep learning.
+
+## AI Statement
+
+I used generative AI as a support tool during this course. I used Gemini by Google for the projects, mainly to explain concepts, debug code, and suggest approaches. I used Claude by Anthropic to draft and format this README, including the reflection. I reviewed the suggestions and adapted them to fit my work. I remain responsible for the final decisions, the interpretation of results, and the submitted work. This experience showed me that AI can speed up learning, but its output needs to be checked.
